@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Neon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Card Neon</h1>
+      <div class="money-display">💰 <span id="moneyValue">0</span></div>
+    </header>
+
+    <main class="app-main">
+      <div class="spin-zone">
+        <button id="spinBtn" class="spin-btn">Random Card</button>
+        <div id="spinResult" class="spin-result"></div>
+      </div>
+
+      <section class="inventory-section">
+        <h2>Inventaire</h2>
+        <div id="inventory" class="inventory-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal carte façon Brawl Stars -->
+  <div id="cardModal" class="card-modal hidden">
+    <div class="card-modal-content">
+      <span id="closeModal" class="close-modal">✖</span>
+
+      <img id="modalImage" class="modal-image" src="">
+      <h2 id="modalName"></h2>
+      <p id="modalRarity"></p>
+      <p id="modalDescription"></p>
+      <p id="modalValue"></p>
+      <p id="modalChance"></p>
+
+      <button id="sellBtn" class="sell-btn">Vendre</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
